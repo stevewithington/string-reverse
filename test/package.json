@@ -11,6 +11,6 @@
   "dependencies": {
     "expect": "^26.3.0",
     "superagent": "^6.0.0",
-    "jest": "^26.3.0"
+    "jest": "^30.4.2"
   }
 }
